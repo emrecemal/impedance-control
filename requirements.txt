@@ -1,0 +1,4 @@
+mujoco
+pin
+numpy
+mujoco-menagerie
